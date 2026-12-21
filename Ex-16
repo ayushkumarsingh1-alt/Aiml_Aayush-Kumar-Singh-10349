@@ -1,0 +1,20 @@
+#  semantic network 
+
+ 
+ 
+semantic_network = {
+    "Dog" : {
+        "is an" : "Animal" ,
+        "has" : "Tail" ,
+        "can" : "Bark"
+    },
+    "Cat" : {
+            "is an" : "Animal" ,
+            "has" : "Tail" ,
+            "can" : "Meow"
+        }
+}
+
+for object,rel in semantic_network.items():
+    for rel,value in rel.items() :
+        print(object,"---->",rel,"---->",value)
